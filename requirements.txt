@@ -1,0 +1,22 @@
+# Core orchestrator & LangChain
+langchain
+langchain-community
+langchain-text-splitters
+langchain-groq
+
+# Vector store & embeddings
+faiss-cpu
+sentence-transformers
+
+# PDF loading
+pypdf
+
+# Env config
+python-dotenv
+
+# Web search & scraping crew
+crewai
+crewai-tools
+
+# Google Gemini SDK used by orchestrator (from google import genai)
+google-genai
